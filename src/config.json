@@ -1,0 +1,14 @@
+{
+  "mode": "repo",
+  "timezone": "America/New_York",
+  "paths": {
+    "root": "/workspaces/role_cons2",
+    "inputs": "Inputs",
+    "master_dir": "Inputs/Master_files"
+  },
+  "report": {
+    "writer_engine": "openpyxl",
+    "include_same": false
+  },
+  "tolerate_legacy_time": true
+}

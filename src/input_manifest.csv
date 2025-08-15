@@ -1,0 +1,4 @@
+Category,FilePattern,SheetName,RequiredColumns,MinRows
+Sales,Inputs/Sales/Input/SLS_M_STR_TST_CS_*.xlsx,SLS_M_STR_TST_CS_Security,Table Name; Column Name,1
+Sales,Inputs/Sales/Input/SLS_Z_INSLS__*.xlsx,SLS_Z_INSLS__Auth_pts,Function,1
+Master,Inputs/Master_files/JM_Master_*.xlsx,Functions,Function Name,1
